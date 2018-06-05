@@ -1,1 +1,1 @@
-![wiki](https://drive.google.com/open?id=1YuZvhI4s-Zps6jjoaIYRfpnIH0KBhQow)
+![ER-Diagramm](https://github.com/maker325/test_guru/blob/master/Untitled%20Diagram.jpg)
